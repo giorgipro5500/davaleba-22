@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Game Boy Color</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-logo">
+                <small>GAME BOY.</small>
+                <span>C</span><span>O</span><span>L</span><span>O</span><span>R</span>
+            </a>
+            <nav class="nav-links">
+                <a href="about.html" class="nav-btn">ABOUT US</a>
+                <a href="contact.html" class="nav-btn active">CONTACT US</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container contact-layout">
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.reset();">
+            <div class="form-row">
+                <div>
+                    <label>First name</label>
+                    <input type="text" required>
+                </div>
+                <div>
+                    <label>Last name</label>
+                    <input type="text" required>
+                </div>
+            </div>
+            <label>Email</label>
+            <input type="email" required>
+            <label>Message</label>
+            <input type="text">
+            <label>Additional details</label>
+            <textarea></textarea>
+            <button type="submit" class="send-btn">Send Message</button>
+        </form>
+
+        <div>
+            <h2 class="help-title">How Can We Help?</h2>
+            <p class="help-text">
+                Please select a topic below related to your inquiry.
+                If you don't find what you need, fill out our contact form.
+            </p>
+            <a href="#" class="help-link">
+                <b>Book a GameBoy cds</b>
+                Request a demo from one of our conversion specialists
+            </a>
+            <a href="#" class="help-link">
+                <b>Get Inspired</b>
+                Discover the many ways in which our customers use
+            </a>
+            <a href="#" class="help-link">
+                <b>Become a Partner</b>
+                Join our Partner program and earn 25% recurring
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <a href="#">Product tour</a>
+                    <a href="#">Heatmaps</a>
+                    <a href="#">Session recordings</a>
+                    <a href="#">Feedback</a>
+                    <a href="#">Survey</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#">For product teams</a>
+                    <a href="#">For product managers</a>
+                    <a href="#">For product designers</a>
+                    <a href="#">For researchers</a>
+                    <a href="#">Case studies</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Learn</h4>
+                    <a href="#">Product tour</a>
+                    <a href="#">Heatmaps</a>
+                    <a href="#">Session recordings</a>
+                    <a href="#">Feedback</a>
+                    <a href="#">Survey</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#">For product teams</a>
+                    <a href="#">For product managers</a>
+                    <a href="#">For product designers</a>
+                    <a href="#">For researchers</a>
+                    <a href="#">Case studies</a>
+                </div>
+            </div>
+            <div class="footer-social">f &nbsp; t &nbsp; in &nbsp; &#9654;</div>
+        </div>
+    </footer>
+</body>
+</html>
